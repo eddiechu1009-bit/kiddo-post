@@ -294,9 +294,15 @@ def classify_link(url: str) -> dict:
             return out
         out["verdict"] = "error"
         return out
-    # 判準 3:最終網址塌回網域根目錄 → 檔案已下架(即使回 200)
+    # 2026-12-01 健檢:fda.gov 對爬蟲一律導到 abuse-detection-apology 頁(首頁也一樣),
+    # 是網域級封鎖,不是連結失效 → 判 blocked,不判 dead。
     orig_path = urlsplit(url).path
     final_path = urlsplit(final).path
+    if "abuse-detection-apology" in final_path:
+        out["verdict"] = "blocked"
+        out["reason"] = "被導到反爬蟲頁(abuse-detection-apology),網域級封鎖"
+        return out
+    # 判準 3:最終網址塌回網域根目錄 → 檔案已下架(即使回 200)
     if (200 <= code < 300 and orig_path not in ROOT_PATHS
             and final_path in ROOT_PATHS):
         out["verdict"] = "dead"
