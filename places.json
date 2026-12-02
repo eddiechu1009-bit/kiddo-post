@@ -783,5 +783,21 @@
     "phone": "03-922-8888",
     "url": "https://www.facebook.com/greenwavetw",
     "highlight": "宜蘭親子景觀餐廳，開闊草地＋沙坑＋戲水池，一次滿足。"
+  },
+  {
+    "id": "hotel-hatono-yilan",
+    "type": "hotel",
+    "category": "飯店",
+    "region": "宜蘭縣",
+    "district": "大同鄉",
+    "name": "鳩之澤凱渡溫泉酒店 HATONO Hot Spring & Villas",
+    "kid_features": ["湯屋", "足湯", "地獄蒸自炊", "森林步道", "四人房"],
+    "age_range": ["3-6", "6-12"],
+    "price_range": "$$$",
+    "coord": [24.5948, 121.5047],
+    "address": "宜蘭縣大同鄉 太平山國家森林遊樂區內（鳩之澤溫泉）",
+    "phone": "",
+    "url": "https://www.mombaby.com.tw/articles/9938506",
+    "highlight": "太平山鳩之澤整修後重新開幕，18 間客房；小小孩泡湯選湯屋或足湯最安心，地獄蒸自己蒸海鮮蔬菜是孩子最期待的一段。"
   }
 ]
