@@ -2426,7 +2426,7 @@
       }
     ],
     "end_date": "2026-12-06",
-    "status": "active"
+    "status": "archived"
   },
   {
     "id": "jindai-autumn-rose-festa-2026",
@@ -11365,7 +11365,7 @@
       }
     ],
     "end_date": "2026-12-06",
-    "status": "active"
+    "status": "archived"
   },
   {
     "id": "ntpc-christmasland-kanahei-2026",
@@ -11398,8 +11398,8 @@
       121.465
     ],
     "title": "板橋 · 2026 新北歡樂耶誕城 × 卡娜赫拉的小動物（11/13~12/27）",
-    "summary": "第 15 年的耶誕城攜手卡娜赫拉的小動物，45 天每晚 17:30~23:00 亮燈；11/14~15 童趣嘉年華、12/4~6 德國耶誕市集。",
-    "highlight": "開城頭兩週比耶誕夜前後好逛；帶小小孩 17:30 亮燈就到、晚餐前離開。官方建議搭大眾運輸。",
+    "summary": "第 15 年的耶誕城攜手卡娜赫拉的小動物，每晚亮燈到 12/27；12/4 新增第二支光雕《耶誕奇幻返航》與首支輪播，12/12~13 耶誕演唱會、12/19 管樂嘉年華、12/20 耶誕平安晚會。",
+    "highlight": "兩支光雕都看完再走，故事前後接得起來。12/12~13 演唱會兩晚最擠，帶小小孩改排 12/19 管樂或平日晚上。官方建議搭大眾運輸。",
     "info": {
       "date": "11/13 ~ 12/27，17:30~23:00",
       "location": "新北市民廣場、板橋車站站前廣場、萬坪公園、府中廣場",
@@ -11415,6 +11415,10 @@
       {
         "name": "新北歡樂耶誕城官網",
         "url": "https://christmasland.ntpc.gov.tw/special-detail.php?i=109"
+      },
+      {
+        "name": "新北市政府 · 主燈新秀、德國耶誕市集（2026/12/4）",
+        "url": "https://www.ntpc.gov.tw/ch/home.jsp?id=e8ca970cde5c00e1&dataserno=f4fc7387a84c931a2c8449d7e6682347"
       }
     ],
     "end_date": "2026-12-27",
@@ -12178,7 +12182,7 @@
       }
     ],
     "end_date": "2026-12-06",
-    "status": "active"
+    "status": "archived"
   },
   {
     "id": "kaohsiung-christmas-life-festival-2026",
@@ -12499,7 +12503,7 @@
       }
     ],
     "end_date": "2026-12-06",
-    "status": "active"
+    "status": "archived"
   },
   {
     "id": "gongguan-sports-center-trial-2026",
@@ -13676,7 +13680,7 @@
       "捷運可達",
       "哺乳室"
     ],
-    "status": "active",
+    "status": "archived",
     "id": "taipei-zoo-gorilla-sketch-abe-2026",
     "category": "taipei",
     "region": "台北市",
@@ -13864,7 +13868,7 @@
     "date": "2026-12-02",
     "week": "2026-W49",
     "facilities": [],
-    "status": "active",
+    "status": "archived",
     "id": "taichung-citizen-picnic-day-2026",
     "category": "outside",
     "region": "台中市",
@@ -13999,7 +14003,7 @@
     "date": "2026-12-02",
     "week": "2026-W49",
     "facilities": [],
-    "status": "active",
+    "status": "archived",
     "id": "ueno-zoo-nut-specimen-workshop-2026",
     "category": "japan",
     "region": "日本",
@@ -14134,5 +14138,548 @@
       }
     ],
     "end_date": "2027-01-12"
+  },
+  {
+    "date": "2026-12-09",
+    "week": "2026-W50",
+    "status": "active",
+    "id": "guandu-arts-week-2026",
+    "category": "taipei",
+    "region": "台北市",
+    "district": "北投區",
+    "type": "表演",
+    "venue": "室內＋戶外",
+    "age_range": [
+      "0-3",
+      "3-6",
+      "6-12"
+    ],
+    "cost": "免費",
+    "facilities": [
+      "捷運可達"
+    ],
+    "tags": [
+      "免費",
+      "兒童劇",
+      "馬戲",
+      "紙風車",
+      "波力"
+    ],
+    "coord": [
+      25.1197,
+      121.4686
+    ],
+    "title": "北投 · 第五屆關渡人文藝術週（12/19~20 · 紙風車下午場免費 · 優尼克馬戲、波力見面）",
+    "summary": "12/19 優尼克當代馬戲團戶外演出，12/20 紙風車劇團下午場免費（B1 人文廳 680 名，16:00 起排隊）；《救援小英雄波力》角色到場，掃 QR Code 抽合照資格，另有管樂、合唱與蔬食市集。",
+    "highlight": "紙風車免費場只有 680 位，16:00 前到 B1 排隊。前一天先看戶外馬戲；波力合照靠抽籤。關渡傍晚風大，帶外套。",
+    "info": {
+      "date": "12/19（六）~ 12/20（日）；紙風車 12/20 下午場",
+      "location": "關渡靜思堂",
+      "age": "全齡",
+      "price": "免費（紙風車下午場 680 名，額滿為止）"
+    },
+    "source_name": "慈善新聞網（大愛電視）",
+    "sources": [
+      {
+        "name": "慈善新聞網 · 關渡人文藝術週 12/19 開跑（2026/12/8）",
+        "url": "https://www.tcnews.com.tw/culture/item/31440.html"
+      }
+    ],
+    "end_date": "2026-12-20"
+  },
+  {
+    "date": "2026-12-09",
+    "week": "2026-W50",
+    "status": "active",
+    "id": "tam-constellation-family-camp-xmas-2026",
+    "category": "taipei",
+    "region": "台北市",
+    "district": "士林區",
+    "type": "親子體驗",
+    "venue": "室內",
+    "age_range": [
+      "3-6",
+      "6-12"
+    ],
+    "cost": "需報名",
+    "facilities": [
+      "捷運可達",
+      "哺乳室"
+    ],
+    "tags": [
+      "需報名",
+      "室內",
+      "天文",
+      "星座盤DIY",
+      "聖誕音樂會"
+    ],
+    "coord": [
+      25.0957,
+      121.5156
+    ],
+    "title": "士林 · 天文館星座「天文親子營」12/12、12/13 ＋「邂逅銀河系－聖誕晨光」12/25 免費球幕音樂會",
+    "summary": "親子營每梯 130 名，展場導覽、星座神話課、星座盤 DIY，加宇宙劇場、立體劇場與宇宙探險車（12/8 09:00 起報名，額滿為止）。12/25 10:00 聖誕晨光由香頌兒童弦樂團配球幕《邂逅銀河系》現場演奏，免費，網路報名至 12/23 22:00。",
+    "highlight": "親子營額滿為止，先上官網看名額。聖誕晨光網路 150 名＋現場排隊 100 名；親子營每梯另保留 10 名給臺北市低收入戶家庭免費參加。",
+    "info": {
+      "date": "親子營 12/12、12/13；聖誕晨光 12/25 10:00（報名至 12/23）",
+      "location": "臺北市立天文科學教育館",
+      "age": "親子、祖孫",
+      "price": "親子營依報名頁；聖誕晨光免費"
+    },
+    "source_name": "臺北天文館",
+    "sources": [
+      {
+        "name": "臺北天文館 · 天文館親子營 12/8 起報名",
+        "url": "https://www.tam.gov.taipei/News_Content.aspx?n=49854D6439EC40C0&sms=72544237BBE4C5F6&s=61C613E2EA26B93D"
+      },
+      {
+        "name": "蕃新聞 · 邂逅銀河系－聖誕晨光（2026/12/8）",
+        "url": "https://n.yam.com/Article/20261208460143"
+      }
+    ],
+    "end_date": "2026-12-25"
+  },
+  {
+    "date": "2026-12-09",
+    "week": "2026-W50",
+    "status": "active",
+    "id": "german-xmas-market-taipei-2026",
+    "category": "taipei",
+    "region": "台北市",
+    "district": "中山區",
+    "type": "節慶市集",
+    "venue": "戶外",
+    "age_range": [
+      "0-3",
+      "3-6",
+      "6-12"
+    ],
+    "cost": "免費",
+    "facilities": [
+      "捷運可達",
+      "推車友善"
+    ],
+    "tags": [
+      "免費",
+      "戶外",
+      "聖誕市集",
+      "德國"
+    ],
+    "coord": [
+      25.0705,
+      121.5207
+    ],
+    "title": "圓山 · 2026 德國聖誕市集 台北場（12/11~12/13 · 免費入場 · 花博長廊廣場）",
+    "summary": "德國經濟辦事處連續第七年辦的聖誕市集：德國香腸、豬腳、聖誕史多倫、熱紅酒、德國商品攤與闔家舞台活動。12/11~12 11:00~21:00，12/13 到 20:00。",
+    "highlight": "捷運圓山站 1 號出口就到，推車最輕鬆。週末傍晚最擠，帶小小孩 11:00 開場就到，吃完去花博草地放電。熱紅酒有酒精。",
+    "info": {
+      "date": "12/11~12/12 11:00~21:00；12/13 11:00~20:00",
+      "location": "圓山花博公園 長廊廣場",
+      "age": "全齡",
+      "price": "免費入場"
+    },
+    "source_name": "德國經濟辦事處",
+    "sources": [
+      {
+        "name": "德國經濟辦事處 · 2026 德國聖誕市集",
+        "url": "https://taiwan.ahk.de/tw/event-2026/2026-german-christmas-market-new-taipei-taipei-taoyuan"
+      }
+    ],
+    "end_date": "2026-12-13"
+  },
+  {
+    "date": "2026-12-09",
+    "week": "2026-W50",
+    "status": "active",
+    "id": "taipei-xmas-love-daan-2026",
+    "category": "taipei",
+    "region": "台北市",
+    "district": "大安區",
+    "type": "節慶市集",
+    "venue": "戶外",
+    "age_range": [
+      "0-3",
+      "3-6",
+      "6-12"
+    ],
+    "cost": "免費",
+    "facilities": [
+      "捷運可達",
+      "推車友善"
+    ],
+    "tags": [
+      "免費",
+      "戶外",
+      "耶誕",
+      "燈飾",
+      "音樂會"
+    ],
+    "coord": [
+      25.03,
+      121.5355
+    ],
+    "title": "大安 · 2026 臺北耶誕愛無限（12/3~2027/1/1 · 12/12 大安森林公園露天音樂臺耶誕音樂會）",
+    "summary": "主燈區在大安森林公園，捷運大安森林公園站陽光大廳也有布置，每天 17:00~22:00 亮燈；12/12 16:00~19:00 露天音樂臺耶誕音樂會。",
+    "highlight": "公園大、草地多，比信義區好推車也不擠。12/12 音樂會聽完剛好亮燈。入夜仍有蚊子，帶防蚊液。",
+    "info": {
+      "date": "12/3 ~ 2027/1/1，17:00~22:00；12/12 16:00~19:00 音樂會",
+      "location": "大安森林公園、捷運大安森林公園站陽光大廳",
+      "age": "全齡",
+      "price": "燈區免費"
+    },
+    "source_name": "蕃新聞（依臺北旅遊網）",
+    "sources": [
+      {
+        "name": "蕃新聞 · 雙北聖誕跨年親子活動總整理（2026/11/30）",
+        "url": "https://n.yam.com/Article/20261130815758"
+      }
+    ],
+    "end_date": "2027-01-01"
+  },
+  {
+    "date": "2026-12-09",
+    "week": "2026-W50",
+    "status": "active",
+    "id": "taichung-xmas-carnival-2026",
+    "category": "outside",
+    "region": "台中市",
+    "district": "中區",
+    "type": "節慶市集",
+    "venue": "戶外",
+    "age_range": [
+      "0-3",
+      "3-6",
+      "6-12"
+    ],
+    "cost": "免費",
+    "facilities": [
+      "台鐵可達"
+    ],
+    "tags": [
+      "免費",
+      "戶外",
+      "耶誕",
+      "燈飾",
+      "水舞秀"
+    ],
+    "coord": [
+      24.1373,
+      120.6869
+    ],
+    "title": "台中 · 2026 台中耶誕嘉年華「夢幻童話」（12/14~2027/1/3 · 17 公尺主燈 · 柳川水舞秀）",
+    "summary": "原創角色「白兔先生」帶路：舊台中火車站前 17 公尺主燈「童話奇想曲」與糖果薑餅屋，綠川星芒燈與發光噴泉，柳川發光玫瑰、撲克牌城堡與「童話茶會」；每天 17:30~22:00 點燈，柳川水舞每半小時一場。",
+    "highlight": "場景讓人想到《愛麗絲夢遊仙境》，出發前先讀一段故事，到現場讓孩子找白兔和茶杯。河岸晚上濕滑，推車走慢一點。",
+    "info": {
+      "date": "12/14 ~ 2027/1/3，17:30~22:00",
+      "location": "舊台中火車站前廣場、綠川、柳川",
+      "age": "全齡",
+      "price": "免費"
+    },
+    "source_name": "臺中觀光旅遊網",
+    "sources": [
+      {
+        "name": "臺中觀光旅遊網 · 2026 台中耶誕嘉年華",
+        "url": "https://travel.taichung.gov.tw/zh-tw/event/activitydetail/10483"
+      }
+    ],
+    "end_date": "2027-01-03"
+  },
+  {
+    "date": "2026-12-09",
+    "week": "2026-W50",
+    "status": "active",
+    "id": "chimei-xmas-weekend-2026",
+    "category": "outside",
+    "region": "台南市",
+    "district": "仁德區",
+    "type": "節慶市集",
+    "venue": "室內＋戶外",
+    "age_range": [
+      "0-3",
+      "3-6",
+      "6-12"
+    ],
+    "cost": "付費（12 歲以下免費）",
+    "facilities": [
+      "停車場",
+      "哺乳室"
+    ],
+    "tags": [
+      "付費",
+      "兒童免費",
+      "聖誕市集",
+      "星光電影",
+      "博物館"
+    ],
+    "coord": [
+      22.9346,
+      120.226
+    ],
+    "title": "台南仁德 · 奇美博物館「2026 聖誕週末 世紀大派對」（12/12、13、19、20 · 12 歲以下免費）",
+    "summary": "結合《埃及之王：法老》特展的聖誕派對：近百場音樂舞蹈、逾百攤異國市集、戶外星光電影、13 公尺藍金聖誕樹，12/19 羅馬士兵互動遊行。14:00~22:00；預售 300 元、現場 350 元。",
+    "highlight": "12 歲以下憑有照片與生日的證件現場換票免費；特展、VR、旋轉木馬另計。帶小小孩下午到、看完 17:30 聖誕樹點燈就回。",
+    "info": {
+      "date": "12/12、12/13、12/19、12/20，14:00~22:00",
+      "location": "奇美博物館 戶外園區與館內限定區域",
+      "age": "全齡",
+      "price": "預售 300 元／現場 350 元；12 歲以下免費"
+    },
+    "source_name": "奇美博物館",
+    "sources": [
+      {
+        "name": "奇美博物館 · 2026 聖誕週末",
+        "url": "https://www.chimeimuseum.org/event/6ad5dd0ae827d"
+      },
+      {
+        "name": "輕旅行 · 票價與免費資格",
+        "url": "https://travel.yam.com/article/141602"
+      }
+    ],
+    "end_date": "2026-12-20"
+  },
+  {
+    "date": "2026-12-09",
+    "week": "2026-W50",
+    "status": "active",
+    "id": "hsinchu-fun-xmas-2026",
+    "category": "outside",
+    "region": "新竹市",
+    "district": "東區",
+    "type": "節慶市集",
+    "venue": "戶外",
+    "age_range": [
+      "0-3",
+      "3-6",
+      "6-12"
+    ],
+    "cost": "免費",
+    "facilities": [
+      "台鐵可達"
+    ],
+    "tags": [
+      "免費",
+      "戶外",
+      "耶誕",
+      "光雕",
+      "市集"
+    ],
+    "coord": [
+      24.8016,
+      120.9716
+    ],
+    "title": "新竹市 · 2026 新竹 FUN 聖誕「雙子座流星雨」（12/5~12/31 · 雙古蹟光雕 · 連四個週末聖誕市集）",
+    "summary": "新竹火車站前 8 公尺聖誕樹、東門城 7 公尺聖誕裝吉祥物「皮卡」，新竹車站與新竹州廳雙古蹟光雕（18:00~22:00）；東門城護城河畔 12/5~6、12/12~13、12/19~20、12/25~27 聖誕市集 15:00~20:00。",
+    "highlight": "搭火車到站就開逛。下午先去玻工館（6 歲以下免費）看捷克玻璃展，傍晚回來看光雕；12/19 有聖誕晚會。",
+    "info": {
+      "date": "12/5 ~ 12/31，17:00~22:00 點燈",
+      "location": "新竹火車站、東門城、護城河、新竹州廳",
+      "age": "全齡",
+      "price": "免費"
+    },
+    "source_name": "美麗佳人",
+    "sources": [
+      {
+        "name": "美麗佳人 · 2026 新竹聖誕節攻略（2026/12/8）",
+        "url": "https://www.marieclaire.com.tw/lifestyle/travel/97539"
+      }
+    ],
+    "end_date": "2026-12-31"
+  },
+  {
+    "date": "2026-12-09",
+    "week": "2026-W50",
+    "status": "active",
+    "id": "german-xmas-market-taoyuan-2026",
+    "category": "outside",
+    "region": "桃園市",
+    "district": "桃園區",
+    "type": "節慶市集",
+    "venue": "戶外",
+    "age_range": [
+      "0-3",
+      "3-6",
+      "6-12"
+    ],
+    "cost": "免費",
+    "facilities": [
+      "推車友善"
+    ],
+    "tags": [
+      "免費",
+      "戶外",
+      "聖誕市集",
+      "德國"
+    ],
+    "coord": [
+      25.0155,
+      121.301
+    ],
+    "title": "桃園 · 2026 德國聖誕市集 桃園場（12/18~12/20 · 免費入場 · 桃園藝文廣場）",
+    "summary": "德國經濟辦事處北台灣三場的最後一站：德國香腸、豬腳、聖誕史多倫、德國商品攤與闔家舞台活動。12/18~19 11:00~20:00，12/20 到 19:00。",
+    "highlight": "可和楊梅仙草嘉年華最後一個週末（12/19~20）排同一天：上午花田、下午市集。",
+    "info": {
+      "date": "12/18~12/19 11:00~20:00；12/20 11:00~19:00",
+      "location": "桃園藝文廣場（桃園區中正路 1188 號）",
+      "age": "全齡",
+      "price": "免費入場"
+    },
+    "source_name": "德國經濟辦事處",
+    "sources": [
+      {
+        "name": "德國經濟辦事處 · 2026 德國聖誕市集",
+        "url": "https://taiwan.ahk.de/tw/event-2026/2026-german-christmas-market-new-taipei-taipei-taoyuan"
+      }
+    ],
+    "end_date": "2026-12-20"
+  },
+  {
+    "date": "2026-12-09",
+    "week": "2026-W50",
+    "status": "active",
+    "id": "meiji-milk-chocolate-100th-exhibit-2026",
+    "category": "japan",
+    "region": "日本",
+    "district": "東京都 千代田區",
+    "type": "展覽",
+    "venue": "室內",
+    "age_range": [
+      "3-6",
+      "6-12"
+    ],
+    "cost": "付費",
+    "facilities": [
+      "車站直結"
+    ],
+    "tags": [
+      "付費",
+      "室內",
+      "巧克力",
+      "繪本作家",
+      "動畫"
+    ],
+    "coord": [
+      35.6768,
+      139.7638
+    ],
+    "title": "東京有樂町 · 「明治ミルクチョコレート100周年展」（12/23~12/30 · 未就學兒免費 · 繪本作家描き下ろし）",
+    "summary": "明治牛奶巧克力 100 年的歷代包裝、廣告與年表，加上 60 多位漫畫家與藝術家新作（ヨシタケシンスケ、ザ・キャビンカンパニー等），並放映 Studio Ponoc 米林宏昌導演特製短篇動畫。11:00~20:00。",
+    "highlight": "寒假剛開始、JR 有樂町站旁，適合排在抵達東京第一天。限定周邊數量有限。",
+    "info": {
+      "date": "12/23 ~ 12/30，11:00~20:00（最後入場 19:30）",
+      "location": "東京國際論壇 Hall E",
+      "age": "全齡",
+      "price": "前売 500 日圓／當日 700 日圓；未就學兒免費"
+    },
+    "source_name": "明治 · 新聞稿",
+    "sources": [
+      {
+        "name": "明治 · 100 周年第 3 彈新聞稿",
+        "url": "https://www.meiji.co.jp/corporate/pressrelease/2026/11_09/index.html"
+      },
+      {
+        "name": "イロハニアート · 會場與票價",
+        "url": "https://topics.smt.docomo.ne.jp/amp/article/irohani/trend/irohani-48394"
+      }
+    ],
+    "end_date": "2026-12-30"
+  },
+  {
+    "date": "2026-12-09",
+    "week": "2026-W50",
+    "status": "active",
+    "id": "blue-front-shibaura-xmas-2026",
+    "category": "japan",
+    "region": "日本",
+    "district": "東京都 港區",
+    "type": "節慶市集",
+    "venue": "戶外",
+    "age_range": [
+      "0-3",
+      "3-6",
+      "6-12"
+    ],
+    "cost": "免費",
+    "facilities": [
+      "推車友善"
+    ],
+    "tags": [
+      "免費",
+      "戶外",
+      "燈飾",
+      "集章",
+      "泡泡"
+    ],
+    "coord": [
+      35.651,
+      139.759
+    ],
+    "title": "東京芝浦 · 「BLUE FRONT CHRISTMAS 2026」可以玩的燈飾（至 12/25 · 免費 · 找聖誕老人集章換聖誕帽）",
+    "summary": "真冷杉聖誕樹與約 18 萬顆金色燈，樹下大黑板自由畫畫，週五至週日 17:00 後每 30 分鐘泡泡演出；週末 13:00~21:00 免費借發光玩具，集滿 3 章換原創聖誕帽。",
+    "highlight": "能畫、能借玩具、能集章，小小孩不會無聊。借來的發光玩具可帶到新浜公園玩；燈飾點到 2027 年 2 月底。",
+    "info": {
+      "date": "至 12/25，17:00~23:30",
+      "location": "BLUE FRONT SHIBAURA 1F South Plaza（港區芝浦 1-1-1）",
+      "age": "全齡",
+      "price": "免費"
+    },
+    "source_name": "野村不動產（PR TIMES）",
+    "sources": [
+      {
+        "name": "PR TIMES · BLUE FRONT CHRISTMAS 2026",
+        "url": "https://prtimes.jp/main/html/rd/p/000001041.000025694.html"
+      }
+    ],
+    "end_date": "2026-12-25"
+  },
+  {
+    "date": "2026-12-09",
+    "week": "2026-W50",
+    "status": "active",
+    "id": "osaka-station-tom-jerry-twilight-2026",
+    "category": "japan",
+    "region": "日本",
+    "district": "大阪府 大阪市北區",
+    "type": "節慶市集",
+    "venue": "室內＋戶外",
+    "age_range": [
+      "0-3",
+      "3-6",
+      "6-12"
+    ],
+    "cost": "免費",
+    "facilities": [
+      "車站直結"
+    ],
+    "tags": [
+      "免費",
+      "燈飾",
+      "集章",
+      "湯姆貓與傑利鼠"
+    ],
+    "coord": [
+      34.7025,
+      135.4959
+    ],
+    "title": "大阪梅田 · 大阪ステーションシティ × 湯姆貓與傑利鼠「Twilight Fantasy 2026」（至 12/25 · 免費數位集章）",
+    "summary": "大阪站史上範圍最大的燈飾，金時計周邊湯姆貓與傑利鼠拍照點；集滿 6 個數位章換原創資料夾（前 5,000 名），指定餐廳點餐送角色貼紙。",
+    "highlight": "就在 JR 大阪站裡，下雨轉車都順路。資料夾、貼紙送完為止。",
+    "info": {
+      "date": "至 12/25；時空の広場燈飾 17:00~23:00",
+      "location": "JR 大阪站・大阪ステーションシティ 5F 時空の広場 等",
+      "age": "全齡",
+      "price": "集章免費"
+    },
+    "source_name": "JR 西日本（PR TIMES）",
+    "sources": [
+      {
+        "name": "PR TIMES · Twilight Fantasy 2026 12 月活動",
+        "url": "https://prtimes.jp/main/html/rd/p/000002492.000095753.html"
+      },
+      {
+        "name": "Twilight Fantasy 2026 官網",
+        "url": "https://osakastationcity.com/twf2026/"
+      }
+    ],
+    "end_date": "2026-12-25"
   }
 ]
