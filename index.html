@@ -1626,10 +1626,15 @@ const AGE_LABELS = {
 };
 
 const TOPICS = [
+  { cls: 't2', emoji: '🎒', title: '寒假在家，先試這 5 個：爸媽和家人自己做的兒童資源',
+    desc: '要印的學習單、睡前故事、科技科普、商業思維故事、台語遊戲，都能免費開始用。每個都寫清楚適合誰、哪些要付費、隱私要留意什麼。',
+    tags: ['寒假', '學習單', 'Podcast', '台語', '免費資源'], soon: false,
+    url: 'topics/parent-made-resources.html', featured: true,
+    readMinutes: 4, sourceCount: 6, resourceList: true },
   { cls: 't1', emoji: '📏', title: '6-12 歲長不高，還是發育太早？看懂生長曲線、性早熟與「轉骨」迷思',
     desc: '孩子比同學矮、女兒胸口摸到會痛的硬塊，是正常還是性早熟？從學校每學期量的身高、生長曲線與標的身高公式，到全球女孩乳房發育每十年提早約 3 個月、台灣初經年齡從 14.85 歲降到 12.20 歲、健保資料庫女孩性早熟就診新個案 2002-2013 年增加 4 倍多，再到 Merck 2026 年版臨床手冊（7-8 歲剛開始發育的女孩可先追蹤）、美歐共識聲明、健保署抑制青春期藥物與生長激素給付條件、食藥署轉骨長高廣告違規案例，拆解 6-12 歲哪些可以等、哪些該看兒童內分泌科，以及怎麼陪孩子談正在改變的身體。',
     tags: ['性早熟', '生長曲線', '身高', '青春期', '6-12歲'], soon: false,
-    url: 'topics/growth-puberty-6to12.html', featured: true,
+    url: 'topics/growth-puberty-6to12.html', featured: false,
     readMinutes: 15, sourceCount: 34 },
   { cls: 't7', emoji: '🛫', title: '0-6 歲帶孩子搭飛機：耳朵痛、抱在腿上與助眠藥，哪些是迷思、哪些有證據',
     desc: '嬰兒票抱在腿上安全嗎？耳朵痛能不能先吃鼻塞藥？從 11 萬筆機上醫療事件分析（抱在腿上的嬰兒占機上受傷 35.8%）、偽麻黃鹼雙盲試驗（耳痛 12% 對 13% 沒差，只多了昏睡）、台北—檀香山航班兒童血氧（7 小時後 98.5% 降到 94.4%）、英國胸腔醫學會 2022 臨床聲明、FAA 與美國兒科學會建議，到疾管署 6-11 個月嬰兒 MMR 提前接種、褪黑激素在台灣以藥品管理、華航安全座椅與嬰兒床規定，拆解 0-6 歲搭機的座位、固定、藥箱與時差，以及哪些寶寶出發前要先看醫師。',
@@ -1820,8 +1825,8 @@ function renderFeaturedArticle() {
           <div class="featured-article-desc">${featured.desc}</div>
           <div class="featured-article-meta">
             <span>⏱️ 閱讀約 ${featured.readMinutes || 10} 分鐘</span>
-            <span>✍️ 嚴謹引用版</span>
-            <span>📚 ${featured.sourceCount || 14} 篇學術來源</span>
+            ${featured.resourceList ? '<span>📋 資源清單</span>' : `<span>✍️ 嚴謹引用版</span>
+            <span>📚 ${featured.sourceCount || 14} 篇學術來源</span>`}
           </div>
           <a class="featured-article-btn" href="${featured.url}" onclick="event.stopPropagation();">📖 立即閱讀 →</a>
         </div>
